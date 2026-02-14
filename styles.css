@@ -1,0 +1,148 @@
+/* ===========================
+    Global Styles
+=========================== */
+body {
+    text-align: center;
+    background: radial-gradient(circle at center, #1a1a2e 0%, #0f0f1a 100%);
+    background-attachment: fixed;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+h1 {
+    font-family: 'Monoton', cursive;
+    font-size: clamp(40px, 8vw, 70px); /* Responsive sizing */
+    margin: 0.2em;
+    color: #ff8c00;
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+}
+
+h2 {
+    margin: 1em 0 0.5em;
+    color: #00ffff;
+    font-weight: 300;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px #00ffff;
+}
+
+/* ===========================
+    Main Controls Panel
+=========================== */
+#controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    max-width: 700px;
+    margin: 20px auto 40px;
+    border-radius: 20px;
+    /* Glassmorphism effect */
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+#controls h2 {
+    grid-column: 1 / -1;
+    font-size: 1.5rem;
+    margin-top: 0;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.control-group label {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    color: #888;
+}
+
+/* Inputs */
+#controls input[type="number"] {
+    width: 80%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background: #000;
+    color: #00ffff;
+    text-align: center;
+    transition: 0.3s;
+}
+
+#controls input[type="number"]:focus {
+    border-color: #00ffff;
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+/* Color Picker Styling */
+#colorPicker {
+    grid-column: 1 / -1;
+    width: 100px;
+    height: 40px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+/* ===========================
+    The Button
+=========================== */
+#button {
+    grid-column: 1 / -1;
+    justify-self: center;
+    padding: 15px 40px;
+    border-radius: 50px;
+    border: none;
+    background: #ff00ff;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(255, 0, 255, 0.4);
+    transition: all 0.3s ease;
+}
+
+#button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 30px rgba(255, 0, 255, 0.6);
+    filter: brightness(1.2);
+}
+
+
+/* ===========================
+    The Design Canvas (Table)
+=========================== */
+#pixelCanvas {
+  
+    background-color: #ffffff; 
+    
+ 
+    margin: 30px auto;
+    border-collapse: collapse;
+    
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.8), 0 0 10px rgba(0, 255, 255, 0.2);
+    
+    border: 8px solid #333;
+    border-radius: 4px;
+    
+    user-select: none;
+}
+
+/* This ensures every NEW cell created by your JS starts with this color */
+#pixelCanvas td {
+    background-color: #ffffff;
+    border: 1px solid #ddd; /* Light grid lines */
+}
+
+

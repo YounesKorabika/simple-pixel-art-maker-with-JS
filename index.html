@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Pixel Art Maker!</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Monoton">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>Lab: Pixel Art Maker</h1>
+
+    <h2>Choose Grid Size</h2>
+    
+
+<div id="controls">
+    <h2>Pixel Art Designer</h2>
+
+    <div class="control-group">
+        <label for="inputHeight">Grid Height</label>
+        <input type="number" id="inputHeight" name="height" min="1" value="80">
+    </div>
+
+    <div class="control-group">
+        <label for="inputWidth">Grid Width</label>
+        <input type="number" id="inputWidth" name="width" min="1" value="80">
+    </div>
+
+    <div class="control-group">
+        <label for="cellSize">Cell Size</label>
+        <input type="number" id="cellSize" name="cellSize" value="10">
+    </div>
+
+    <input type="color" id="colorPicker">
+
+    <input id="button" type="button" value="Create Grid">
+</div>
+
+
+
+    <h2 id="pixelCanvasHeading">Design Canvas</h2>
+    <table id="pixelCanvas">
+    
+    </table>
+    <script src="designs.js"></script>
+</body>
+
+</html>
